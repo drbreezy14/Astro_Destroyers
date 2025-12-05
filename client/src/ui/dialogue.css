@@ -1,0 +1,47 @@
+.dialogue-panel {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(900px, 90vw);
+  background: rgba(12, 16, 30, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  padding: 10px 14px;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  color: #eaf4ff;
+  font-family: "Chakra Petch", "Segoe UI", sans-serif;
+  pointer-events: none;
+}
+
+.dialogue-line {
+  display: flex;
+  gap: 6px;
+  margin: 4px 0;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.dialogue-placeholder {
+  opacity: 0.7;
+}
+
+.speaker {
+  color: #7be0ff;
+  font-weight: 700;
+}
+
+.text {
+  flex: 1;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

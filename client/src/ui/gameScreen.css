@@ -1,0 +1,95 @@
+.game-shell {
+  background: radial-gradient(circle at 10% 20%, rgba(86, 199, 255, 0.18), transparent 32%),
+    radial-gradient(circle at 80% 40%, rgba(255, 156, 246, 0.18), transparent 30%),
+    #050a12;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.canvas-wrap {
+  position: relative;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 1280px;
+  max-height: 720px;
+}
+
+.corner-controls {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  gap: 8px;
+}
+
+.corner-controls button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: #fff;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pause-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 8, 16, 0.72);
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(6px);
+}
+
+.pause-card {
+  background: rgba(12, 16, 30, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 18px;
+  width: 340px;
+  text-align: center;
+  color: #eaf4ff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+.pause-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+.pause-actions button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pause-actions .primary {
+  background: linear-gradient(90deg, #56c7ff, #7cf2c7);
+  color: #041018;
+}
+
+.pause-actions .ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.75;
+}

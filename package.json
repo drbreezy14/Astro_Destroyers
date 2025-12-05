@@ -1,0 +1,28 @@
+{
+  "name": "astro-destroyers",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Astro Destroyers demo monorepo (client + server)",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "install:all": "npm --prefix client install && npm --prefix server install",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "lint": "npm --prefix client run lint --if-present"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drbreezy14/Astro_Destroyers.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/drbreezy14/Astro_Destroyers/issues"
+  },
+  "homepage": "https://github.com/drbreezy14/Astro_Destroyers#readme"
+}
